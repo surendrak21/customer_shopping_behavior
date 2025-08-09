@@ -82,13 +82,20 @@ A leading retail company aims to better understand changes in customer purchasin
 ---
 
 ## 📁 Repository Structure
-Customer Shopping Behavior
-├── Customer_Behavior_data_engineering.ipynb
-├── Customer_Behavior_SQL_Queries.sql
-├── Customer_Behavior_Dashboard.pbix
-├── Customer Shopping Behavior Report.pdf
-├── Customer-Shopping-Behavior-Analysis.pptx
+```
+customer_shopping_behavior/
+│
+├── notebooks/
+│   └── Customer_Behavior_data_engineering.ipynb
+├── sql/
+│   └── Customer_Behavior_SQL_Queries.sql
+├── dashboard/
+│   └── Customer_Behavior_Dashboard.pbix
+├── reports/
+│   ├── Customer Shopping Behavior Report.pdf
+│   └── Customer-Shopping-Behavior-Analysis.pptx
 └── README.md
+```
 
 ---
 
